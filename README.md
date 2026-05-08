@@ -57,14 +57,4 @@ Total: ~20 minutes for a thorough read.
 - **Mock:** all data, all incidents, all dollar amounts. The mock data generator (`scripts/generate_mock_data.py`) produces 90 days of realistic-looking metrics with three intentionally injected Tier-0 incidents that the runbooks reference. Anchored to 2026-05-08.
 - **Real:** the architecture, the failure-mode reasoning, the SLO targets, the runbook structure, and the program-management approach. These reflect how a Tier-0 commerce platform is actually run — what changes between companies is the names of the services and the specific dollar thresholds, not the shape of the work.
 
----
-
-## Why this matches the role
-
-The role wants a TPM who can lead engineering-heavy programs across subscription, pricing, invoicing, payments, and partner flows, with strong emphasis on Tier-0 resilience and executive communication. This portfolio maps directly:
-
-- **Growth Commerce surface area** → the architecture covers membership, plans/pricing, invoicing, payment orchestration, partner billing, ledger.
-- **Tier-0 resilience** → three failure runbooks span external dependency, internal logic, and B2B reconciliation failure modes.
-- **Cross-functional execution** → the program in the exec summary names workstreams, owners, allocations, and milestones.
-- **Technical communication** → exec summary, runbooks, and architecture are written for three different audiences (VP, on-call engineer, peer TPM) to demonstrate range.
-- **Backend partnership** → SLOs, event contracts, idempotency rules, and post-incident hardening actions show I can hold my end of an engineering conversation.
+]
